@@ -1,0 +1,81 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #555;
+  background: #fff;
+}
+
+.title {
+  flex: 1;
+}
+
+.deadline {
+  width: 120px;
+}
+
+.deadline span {
+  background: #f59e0b;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.actions {
+  width: 30px;
+  text-align: right;
+}
+.new-task {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.task.done {
+  background: #f1f5f4;
+  border-color: #b8c4c2;
+}
+
+.task.done .title {
+  text-decoration: line-through;
+  color: #8a9694;
+}
+
+.task.done .deadline span {
+  background: #cbd5d3;
+  color: #6b7775;
+}
+
+
+.archive {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.75rem;
+}
+
+.btn-archive {
+  background: #0f766e;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-archive:hover {
+  background: #115e59;
+}
